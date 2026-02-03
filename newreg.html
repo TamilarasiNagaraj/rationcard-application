@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GE-Portal</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <span class="icon1">■</span>
+    <span class="text">G E-Portal</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" class="login-btn">Login</a>
+  </nav>
+</header>
+
+  <section class="register-section">
+    <div class="register-container">
+
+      <h1>New User Registration</h1>
+
+      <form class="register-form">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Mobile Number</label>
+        <div class="otp-row">
+          <input type="text" placeholder="Enter your mobile number" required>
+          <button type="button" class="otp-btn">Get OTP</button>
+        </div>
+
+        <label>OTP</label>
+        <input type="text" placeholder="Enter OTP" required>
+
+        <label>Aadhaar Number</label>
+        <input type="text" placeholder="Enter your Aadhaar number" required>
+
+        <label>Password</label>
+        <input type="password" >
+
+        <button type="button" class="register-btn" onclick="window.location.href='login.html'">Register</button>
+      </form>
+
+      <p class="login-link">
+        Already have an account? <a href="login.html">Login</a>
+      </p>
+<br>
+    </div>
+  </section>
+
+
+
+
+
+
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Accessibility</a>
+  </div>
+
+  <p>© 2024 Ration Card Services. All rights reserved.</p>
+</footer>
+</body>
+</html>

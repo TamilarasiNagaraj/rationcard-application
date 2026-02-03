@@ -1,0 +1,496 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #E8EDF2;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #373C7D;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.logo .icon {
+  font-size: 14px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Login Button */
+.login-btn {
+  background-color: #373C7D;
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 380px;
+  margin: 20px 30px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-image: url('image/Depth\ 6\,\ Frame\ 8.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Dark Overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* Content */
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-overlay h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero-overlay p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  opacity: 0.95;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Primary Button */
+.btn.primary {
+  background-color: #373C7D;
+  color: #fff;
+}
+
+/* Secondary Button */
+.btn.secondary {
+  background-color: #ffffff;
+  color: #000;
+}
+/* Info Section */
+.info-section {
+  background-color: #E8EDF2;
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Headings */
+.info-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+/* Paragraph */
+.info-section p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 30px;
+  max-width: 900px;
+}
+
+/* Contact Title spacing */
+.contact-title {
+  margin-top: 40px;
+}
+
+/* Apply Button */
+.apply-btn-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.apply-btn {
+  display: inline-block;
+  background-color: #373C7D;
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* Footer */
+.footer {
+  background-color: #373C7D;
+  color: #fff;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footer p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+/* About Page */
+.about-section {
+  background-color: #E8EDF2;
+  padding: 60px 20px;
+  min-height: calc(100vh - 120px);
+}
+
+.about-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Headings */
+.about-container h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.about-container h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 35px;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+/* Paragraphs */
+.about-container p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+  max-width: 950px;
+}
+.contact-list{
+    color: #333;
+}
+
+/* Login Page */
+.login-section {
+  background-color: #E8EDF2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+/* Title */
+.login-container h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  color: #111;
+}
+
+/* Form */
+.login-form {
+  text-align: left;
+}
+
+.login-form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border: 1px solid #d5dbea;
+  font-size: 14px;
+}
+
+/* Forgot password */
+.forgot {
+  text-align: right;
+  margin-bottom: 18px;
+}
+
+.forgot a {
+  font-size: 13px;
+  color: #4b6cb7;
+  text-decoration: none;
+}
+
+/* Login Button */
+.login-form button {
+  width: 100%;
+  background-color: #373C7D;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Register */
+.register {
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.register a {
+  color: #4b6cb7;
+  text-decoration: none;
+}
+/* Registration Page */
+.register-section {
+  background-color: #E8EDF2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+}
+
+/* Title */
+.register-container h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+/* Form */
+.register-form {
+  text-align: left;
+}
+
+.register-form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border: 1px solid #d5dbea;
+  font-size: 14px;
+}
+
+/* OTP Row */
+.otp-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.otp-row input {
+  margin-bottom: 0;
+}
+
+.otp-btn {
+  background-color: #f1f3f8;
+  border: 1px solid #d5dbea;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  width:105px;
+}
+
+/* Register Button */
+.register-btn {
+  width: 100%;
+  background-color: #373C7D;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Login Link */
+.login-link {
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #4b6cb7;
+  text-decoration: none;
+}
+/* Applicant Page */
+.applicant-section {
+  background-color: #E8EDF2;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.applicant-container {
+  max-width: 520px;
+  margin: auto;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+
+.step {
+  width: 32px;
+  height: 32px;
+  background-color: #d5dbea;
+  color: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.step.active {
+  background-color: #373C7D;
+  color: #fff;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  background-color: #d5dbea;
+}
+
+/* Title */
+.applicant-container h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.applicant-form label {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.applicant-form input,
+.applicant-form select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #d5dbea;
+  font-size: 14px;
+}
+
+/* Next Button */
+.next-btn {
+  background-color: #373C7D;
+  color: #fff;
+  border: none;
+  padding: 8px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  float: right;
+}

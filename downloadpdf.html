@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GE-Portal</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="downloadpdf.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <span class="icon1">■</span>
+    <span class="text">G E-Portal</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" class="login-btn">Login</a>
+  </nav>
+</header>
+
+<section class="download-section">
+  <div class="download-container">
+
+    <h1>Download Ration Card</h1>
+
+    <div class="content">
+
+      <!-- Card Image -->
+      <div class="card-preview">
+        <!-- Replace image with your own ration card preview -->
+        <img src="image/861ab1461e6fe755d4b6ef342bdf5c23c595f8b5.png" alt="Ration Card">
+      </div>
+
+      <!-- Details -->
+      <div class="details">
+        <div><span>Application Status</span></div>
+        <div><strong>Application Number:</strong> RC2024001234</div>
+        <div><strong>Applicant Name:</strong> Priya Sharma</div>
+        <div><strong>Application Date:</strong> 2024-07-20</div>
+        <div class="status">Current Status: Approved</div>
+      </div>
+
+    </div>
+
+    <!-- Buttons -->
+    <div class="btn-row">
+      <button class="btn" onclick="showSuccess()">Download PDF</button>
+      <button class="btn secondary" onclick="window.print()">Print</button>
+    </div>
+<div id="downloadSuccess" class="success-msg">
+  Download Successfully!!!!
+</div>
+
+  </div>
+</section>
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Accessibility</a>
+  </div>
+
+  <p>© 2024 Ration Card Services. All rights reserved.</p>
+</footer>
+
+
+<script>
+  function showSuccess() {
+    const msg = document.getElementById("downloadSuccess");
+    msg.style.display = "block";
+
+    // auto hide after 3 seconds (optional)
+    setTimeout(() => {
+      msg.style.display = "none";
+    }, 3000);
+  }
+</script>
+</body>
+</html>

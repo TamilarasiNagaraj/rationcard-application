@@ -1,0 +1,117 @@
+ .ack-section {
+      padding: 40px 30px;
+      min-height: 100vh;
+    }
+
+    .ack-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .ack-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .ack-left {
+      flex: 1;
+    }
+
+    .ack-right {
+      width: 280px;
+    }
+
+    .success-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    .success-text {
+      font-size: 13px;
+      color: #333;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 20px 0 10px;
+    }
+
+    .details {
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .details span {
+      color: #4b6cb7;
+    }
+
+    /* Next Steps */
+    .steps {
+      margin-top: 10px;
+      font-size: 13px;
+    }
+
+    .steps label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #666;
+      margin-top: 12px;
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      gap: 16px;
+      margin-top: 25px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      background: #373C7D;
+      color: #fff;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .btn.secondary {
+      background: #5b77a5;
+    }
+
+    .btn.link {
+      background: transparent;
+      color: #111;
+      padding: 8px 0;
+    }
+
+    /* Illustration box */
+    .illustration {
+      background: #fff;
+      border-radius: 6px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .illustration img {
+      width: 100%;
+      border-radius: 6px;
+    }

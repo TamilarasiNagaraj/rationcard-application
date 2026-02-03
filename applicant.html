@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GE-Portal</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="applicant.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <span class="icon1">■</span>
+    <span class="text">G E-Portal</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" class="login-btn">Login</a>
+  </nav>
+</header>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Applicant Details</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<section class="applicant-section">
+  <div class="applicant-container">
+
+    <!-- STEPS -->
+    <div class="steps">
+      <div class="step active" id="step1">1</div>
+      <div class="line"></div>
+      <div class="step" id="step2">2</div>
+      <div class="line"></div>
+      <div class="step" id="step3">3</div>
+      <div class="line"></div>
+      <div class="step" id="step4">4</div>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="form-step active" id="form-step-1">
+      <h2>Applicant Details</h2>
+
+      <label>Name</label>
+      <input type="text">
+
+      <label>Gender</label>
+      <select>
+        <option>Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+
+      <label>Date of Birth</label>
+      <input type="text" placeholder="DD/MM/YYYY">
+
+      <label>Aadhaar Number</label>
+      <input type="text">
+
+      <label>Mobile Number</label>
+      <input type="text">
+
+      <button class="next-btn" onclick="next1()">Next</button>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="form-step" id="form-step-2">
+      <h2>Address Details</h2>
+
+      <label>District</label>
+      <select><option>Select District</option></select>
+
+      <label>Taluk</label>
+      <select><option>Select Taluk</option></select>
+
+      <label>Village/City</label>
+      <select><option>Select Village/City</option></select>
+
+      <label>Full Address</label>
+      <textarea></textarea>
+
+      <label>Pincode</label>
+      <input type="text">
+
+      <div class="btn-row">
+        <button class="prev-btn" onclick="prev2()">Previous</button>
+        <button class="next-btn" onclick="next2()">Next</button>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="form-step" id="form-step-3">
+      <h2>Family Details</h2>
+      <p class="step-note">Please provide details of family members.</p>
+
+      <select>
+        <option>Select Relationship</option>
+        <option>Spouse</option>
+        <option>Child</option>
+      </select>
+
+      <input type="text" placeholder="Age">
+      <input type="text" placeholder="Aadhaar Number">
+
+      <button class="add-btn">Add Member</button>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Relationship</th>
+            <th>Age</th>
+            <th>Aadhaar Number</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Spouse</td>
+            <td>32</td>
+            <td>XXXX-XXXX-1234</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="btn-row">
+        <button class="prev-btn" onclick="prev3()">Previous</button>
+        <button class="next-btn" onclick="next3()">Next</button>
+      </div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="form-step" id="form-step-4">
+      <h2>Upload Documents</h2>
+      <p class="step-note">Upload required documents.</p>
+
+      <div class="upload-box">
+        <div><strong>Aadhaar Card</strong><p>Upload Aadhaar</p></div>
+        <button class="upload-btn">Upload</button>
+      </div>
+
+      <div class="upload-box">
+        <div><strong>Address Proof</strong><p>Upload address proof</p></div>
+        <button class="upload-btn">Upload</button>
+      </div>
+
+      <div class="upload-box">
+        <div><strong>Income Certificate</strong><p>Upload income certificate</p></div>
+        <button class="upload-btn">Upload</button>
+      </div>
+      <div class="upload-box">
+        <div><strong>Passport</strong><p>Upload passport certificate</p></div>
+        <button class="upload-btn">Upload</button>
+      </div>
+      <div class="upload-box">
+        <div><strong>Marriage Certificate</strong><p>Upload marriage certificate</p></div>
+        <button class="upload-btn">Upload</button>
+      </div>
+
+      <div class="btn-row">
+        <button class="prev-btn" onclick="prev4()">Previous</button>
+        <button class="submit-btn" onclick="window.location.href='submit.html'">Submit Application</button>
+      </div>
+    </div>
+
+  </div>
+ 
+</section>
+
+<script>
+  function show(step) {
+    for (let i = 1; i <= 4; i++) {
+      document.getElementById("form-step-" + i).classList.remove("active");
+      document.getElementById("step" + i).classList.remove("active");
+    }
+    document.getElementById("form-step-" + step).classList.add("active");
+    document.getElementById("step" + step).classList.add("active");
+  }
+
+  function next1() { show(2); }
+  function prev2() { show(1); }
+  function next2() { show(3); }
+  function prev3() { show(2); }
+  function next3() { show(4); }
+  function prev4() { show(3); }
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Accessibility</a>
+  </div>
+
+  <p>© 2024 Ration Card Services. All rights reserved.</p>
+</footer>
+</body>
+</html>

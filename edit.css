@@ -1,0 +1,55 @@
+
+    .profile-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .profile-container {
+      width: 100%;
+      max-width: 380px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 6px;
+      color: #111;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 18px;
+      border-radius: 6px;
+      border: 1px solid #d5dbea;
+      font-size: 14px;
+      background: #fff;
+    }
+
+    input[readonly] {
+      background: #f1f3f8;
+      color: #555;
+    }
+
+    .btn {
+      background: #373C7D;
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
